@@ -29,3 +29,4 @@ Gitを使ってファイルを管理する方法を学びました。
 また、ブランチの作成やマージ、コンフリクトの解消、コミット履歴の確認についても学びました。
 
 GitHubを使ってリモートリポジトリにプロジェクトをアップロードする方法も学びました。
+I learned how to connect a local repository to GitHub and push branches to a remote repository.
